@@ -225,6 +225,7 @@ Go CGo example: [`examples/golang`](examples/golang) mirrors the C# example with
 | Repo. Name | Language | Maintainer |
 |---|---|:---:|
 | [FishS2Sharp](https://github.com/subspecs/FishS2Sharp) | `C#` | <a href="https://github.com/subspecs" target="_blank"><center><img src="https://images.weserv.nl/?url=avatars.githubusercontent.com/u/45248469?v=4&h=35&w=35&fit=cover&mask=circle&maxage=7d" alt="SubSpecs"></center></a> |
+| [s2-tts](https://github.com/orrinwitt/s2-tts) | `Docker` | <a href="https://github.com/orrinwitt" target="_blank"><center><img src="https://images.weserv.nl/?url=avatars.githubusercontent.com/u/9917194?v=4&h=35&w=35&fit=cover&mask=circle&maxage=7d" alt="orrinwitt"></center></a> |
 
 ---
 
